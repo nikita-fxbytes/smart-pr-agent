@@ -1,0 +1,78 @@
+Overview / Purpose  
+This document defines mandatory technical, security, and architectural rules to ensure consistent API behavior, strong security practices, scalable and maintainable architecture, and clear backend–frontend contracts across all projects utilizing the specified technology stack.
+
+Scope  
+Applies to all backend and frontend technologies, frameworks, and databases, specifically focusing on NextJS, TypeScript, Material UI, HTML, CSS, REST, HTTPS, Token-based authentication, JWT, Access Token, Refresh Token, PostgreSQL, and TypeORM.
+
+Governance & Priority  
+1. Common Policy  
+2. Client Policy  
+3. Company Policy  
+4. Stack Policy Guideline  
+
+Security  
+- Apply least privilege everywhere.  
+- Validate, sanitize, and encode all client input.  
+- Secrets must never be hardcoded.  
+- Use HTTPS/TLS for all APIs.  
+- Token-based authentication (JWT) with expiration is mandatory.  
+- Role-Based Access Control (RBAC) is required.  
+- Never store tokens in localStorage; use secure HttpOnly cookies instead.  
+- Invalidate refresh tokens on logout.  
+- Authorization checks must occur at controller and guard levels.  
+
+Backend Guidelines  
+- MVC architecture is mandatory with strict separation of concerns.  
+- Request flow: Request → Controller → Service → Model → Data Source → View → Response.  
+- Models represent business logic and data, containing mandatory fields: id, createdAt, updatedAt, deletedAt.  
+- Controllers handle requests, validation, service calls, and responses, remaining thin without business logic.  
+- All business logic must reside in Services, which manage rules, transactions, and multi-model workflows.  
+- Views handle presentation only, with no business logic or data access allowed.  
+- PostgreSQL is the mandatory database, and TypeORM is the default ORM for schema definition, migrations, and data access.  
+
+Frontend Guidelines  
+- Frontend: NextJS (TypeScript), Material UI, HTML, CSS.  
+- Use semantic HTML and ensure accessibility.  
+- Avoid inline styles; keep styles modular and scoped.  
+- Use Material UI components first and avoid custom CSS when MUI props solve the problem.  
+- All colors, spacing, typography must come from the theme.  
+- Ensure all inputs are controlled and validation logic is outside the UI.  
+
+API Standards  
+- APIs must follow RESTful conventions with resource-oriented URLs.  
+- URL format: /api/v1/<resource> using lowercase, kebab-case, plural nouns.  
+- Standard response format:  
+  {  
+    "success": true,  
+    "statusCode": 200,  
+    "message": "Operation successful",  
+    "data": {}  
+  }  
+- Error format:  
+  {  
+    "success": false,  
+    "statusCode": 400,  
+    "message": "Validation failed",  
+    "errors": []  
+  }  
+- Every API must use a DTO for validation before controller execution.  
+- Centralized error handling is mandatory.  
+
+Code Quality & Reviews  
+- Code reviews must verify security rules, naming conventions, DTO usage, and response structure.  
+- Violations must be fixed before merge.  
+- All database changes require code review and schema validation.  
+
+Testing / Release  
+- Unit tests for business logic are mandatory.  
+- Edge cases and error paths must be tested.  
+- Code must pass linting and formatting checks.  
+
+Compliance Checklist  
+- All HTML must pass W3C HTML Validator.  
+- Every HTML page must include charset, viewport, title, and description.  
+- All database changes require code review and schema validation.  
+- Every migration must be tested.  
+- Logs must be immutable and centrally stored.  
+
+This unified policy document ensures a secure, scalable, maintainable, and compliant coding environment across all projects.
