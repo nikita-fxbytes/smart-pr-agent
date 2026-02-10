@@ -21,10 +21,19 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '20'
-          cache: 'npm'
+          # If using package-lock.json at root, you can uncomment below to speed up builds:
+          # cache: 'npm'
+          # If your lock file is in a subdirectory (monorepo), use:
+          # cache-dependency-path: './client/package-lock.json'
 
-      - name: Install Dependencies
-        run: npm install
+      - name: Install Project Dependencies (Root)
+        run: |
+          if [ -f package.json ]; then
+            echo "📦 Root package.json found. Installing dependencies..."
+            npm install
+          else
+            echo "ℹ️ No package.json found in root. Skipping root install."
+          fi
 
       - name: Setup and Run AI Governance
         env:
