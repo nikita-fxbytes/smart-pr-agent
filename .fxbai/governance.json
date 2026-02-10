@@ -38,7 +38,20 @@
             "minDescriptionLength": 20
         },
         "validation": {
-            "commands": []
+            "commands": [
+                {
+                    "name": "Lint (client)",
+                    "cmd": "cd client && npm run lint"
+                },
+                {
+                    "name": "Build (client)",
+                    "cmd": "cd client && npm run build"
+                },
+                {
+                    "name": "Type Check (client)",
+                    "cmd": "cd client && npx tsc --noEmit"
+                }
+            ]
         }
     }
 }
