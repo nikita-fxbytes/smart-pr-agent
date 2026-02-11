@@ -331,5 +331,9 @@
     "modulesByStatus": {
       "pending": 7
     }
-  }
+  },
+  "protectedBranches": [
+    "main",
+    "develop"
+  ]
 }
