@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "v1",
+  "project": {
+    "name": "Unified Policy Project",
+    "description": "A project ensuring consistent API behavior, strong security practices, scalable architecture, and clear backend–frontend contracts.",
+    "domain": "TBD",
+    "owner": "TBD"
+  },
+  "stack": {
+    "backend": {
+      "framework": "TBD",
+      "language": "TypeScript",
+      "runtime": "TBD",
+      "version": "TBD",
+      "not_used": false
+    },
+    "frontend": {
+      "framework": "NextJS",
+      "language": "TypeScript",
+      "stateManagement": "TBD",
+      "styling": "Material UI",
+      "not_used": false
+    },
+    "database": {
+      "type": "PostgreSQL",
+      "orm": "TypeORM",
+      "migrationStrategy": "TBD",
+      "not_used": false
+    }
+  },
+  "architecture": {
+    "style": "MVC",
+    "modulesPattern": "TBD",
+    "sharedPattern": "TBD",
+    "configPattern": "TBD",
+    "apiStyle": "REST"
+  },
+  "security": {
+    "authentication": "TBD",
+    "authorization": "TBD",
+    "secretsManagement": "TBD",
+    "rateLimit": false,
+    "refreshToken": false,
+    "auditing": false
+  },
+  "testing": {
+    "backend": {
+      "framework": "TBD",
+      "helpers": [],
+      "optional": [],
+      "coverageTarget": 0
+    },
+    "frontend": {
+      "unit": [
+        "TBD"
+      ],
+      "component": [
+        "TBD"
+      ],
+      "e2e": [
+        "TBD"
+      ]
+    }
+  },
+  "deployment": {
+    "containerized": false,
+    "ci": "TBD",
+    "cd": "TBD",
+    "hosting": "TBD",
+    "environments": [
+      "TBD"
+    ],
+    "rolloutStrategy": "TBD"
+  },
+  "nonFunctional": {
+    "expectedUsers": 0,
+    "scalability": "TBD",
+    "availability": "TBD",
+    "latency": "TBD",
+    "compliance": []
+  },
+  "requirements": {
+    "functional": [
+      "TBD"
+    ],
+    "constraints": [],
+    "outOfScope": []
+  },
+  "assumptions": []
+}

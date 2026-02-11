@@ -1,0 +1,339 @@
+{
+  "schemaVersion": "v1",
+  "projectId": "smart-pr-agent",
+  "modules": [
+    {
+      "id": "9bc6c62a-06df-4693-96d7-55fe5e19c748",
+      "name": "auth",
+      "type": "service",
+      "status": "pending",
+      "path": "server/src/modules/auth",
+      "files": [],
+      "dependencies": [],
+      "dependents": [
+        "user"
+      ],
+      "metadata": {
+        "description": "Handles user authentication and token management.",
+        "version": "1.0.0",
+        "tags": [
+          "JWT authentication",
+          "token expiration"
+        ]
+      },
+      "packages": {
+        "dependencies": [
+          "jsonwebtoken",
+          "bcrypt"
+        ],
+        "devDependencies": []
+      },
+      "config": {
+        "env": [
+          "JWT_SECRET=example"
+        ],
+        "scripts": {}
+      },
+      "createdAt": "2026-02-10T07:28:22.164Z",
+      "updatedAt": "2026-02-10T07:28:22.164Z",
+      "generationLog": [
+        {
+          "timestamp": "2026-02-10T07:28:22.164Z",
+          "action": "created",
+          "message": "Auto-detected from blueprint (priority: high)"
+        }
+      ]
+    },
+    {
+      "id": "92f9bf7f-b53f-4a21-82da-91fdde2367cb",
+      "name": "user",
+      "type": "service",
+      "status": "pending",
+      "path": "server/src/modules/user",
+      "files": [],
+      "dependencies": [
+        "auth"
+      ],
+      "dependents": [
+        "user-controller"
+      ],
+      "metadata": {
+        "description": "Manages user data and interactions.",
+        "version": "1.0.0",
+        "tags": [
+          "user registration",
+          "user profile management"
+        ]
+      },
+      "packages": {
+        "dependencies": [
+          "class-validator",
+          "class-transformer"
+        ],
+        "devDependencies": []
+      },
+      "config": {
+        "env": [],
+        "scripts": {}
+      },
+      "createdAt": "2026-02-10T07:28:22.164Z",
+      "updatedAt": "2026-02-10T07:28:22.164Z",
+      "generationLog": [
+        {
+          "timestamp": "2026-02-10T07:28:22.164Z",
+          "action": "created",
+          "message": "Auto-detected from blueprint (priority: high)"
+        }
+      ]
+    },
+    {
+      "id": "ec1eb28e-1046-4e2c-9aeb-d91fc367e653",
+      "name": "common",
+      "type": "util",
+      "status": "pending",
+      "path": "server/src/modules/common",
+      "files": [],
+      "dependencies": [],
+      "dependents": [],
+      "metadata": {
+        "description": "Contains shared utilities and helpers.",
+        "version": "1.0.0",
+        "tags": [
+          "error handling",
+          "response formatting"
+        ]
+      },
+      "packages": {
+        "dependencies": [],
+        "devDependencies": []
+      },
+      "config": {
+        "env": [],
+        "scripts": {}
+      },
+      "createdAt": "2026-02-10T07:28:22.164Z",
+      "updatedAt": "2026-02-10T07:28:22.164Z",
+      "generationLog": [
+        {
+          "timestamp": "2026-02-10T07:28:22.164Z",
+          "action": "created",
+          "message": "Auto-detected from blueprint (priority: medium)"
+        }
+      ]
+    },
+    {
+      "id": "8ceff660-9b8d-4345-82e6-59de25242938",
+      "name": "user-controller",
+      "type": "controller",
+      "status": "pending",
+      "path": "server/src/modules/user/controllers",
+      "files": [],
+      "dependencies": [
+        "user"
+      ],
+      "dependents": [],
+      "metadata": {
+        "description": "Handles HTTP requests related to user operations.",
+        "version": "1.0.0",
+        "tags": [
+          "create user",
+          "get user details"
+        ]
+      },
+      "packages": {
+        "dependencies": [],
+        "devDependencies": []
+      },
+      "config": {
+        "env": [],
+        "scripts": {}
+      },
+      "createdAt": "2026-02-10T07:28:22.164Z",
+      "updatedAt": "2026-02-10T07:28:22.164Z",
+      "generationLog": [
+        {
+          "timestamp": "2026-02-10T07:28:22.164Z",
+          "action": "created",
+          "message": "Auto-detected from blueprint (priority: high)"
+        }
+      ]
+    },
+    {
+      "id": "d9869c0a-d0ef-4733-8790-46a91f4d94be",
+      "name": "user-entity",
+      "type": "entity",
+      "status": "pending",
+      "path": "server/src/modules/user/entities",
+      "files": [],
+      "dependencies": [],
+      "dependents": [],
+      "metadata": {
+        "description": "Defines the user data model.",
+        "version": "1.0.0",
+        "tags": [
+          "user schema definition"
+        ]
+      },
+      "packages": {
+        "dependencies": [
+          "typeorm"
+        ],
+        "devDependencies": []
+      },
+      "config": {
+        "env": [],
+        "scripts": {}
+      },
+      "createdAt": "2026-02-10T07:28:22.164Z",
+      "updatedAt": "2026-02-10T07:28:22.164Z",
+      "generationLog": [
+        {
+          "timestamp": "2026-02-10T07:28:22.164Z",
+          "action": "created",
+          "message": "Auto-detected from blueprint (priority: high)"
+        }
+      ]
+    },
+    {
+      "id": "67f2f915-aa12-4430-9b6c-9ce7716e8b2c",
+      "name": "user-dto",
+      "type": "dto",
+      "status": "pending",
+      "path": "server/src/modules/user/dto",
+      "files": [],
+      "dependencies": [],
+      "dependents": [],
+      "metadata": {
+        "description": "Data Transfer Objects for user operations.",
+        "version": "1.0.0",
+        "tags": [
+          "user registration DTO",
+          "user update DTO"
+        ]
+      },
+      "packages": {
+        "dependencies": [],
+        "devDependencies": []
+      },
+      "config": {
+        "env": [],
+        "scripts": {}
+      },
+      "createdAt": "2026-02-10T07:28:22.164Z",
+      "updatedAt": "2026-02-10T07:28:22.164Z",
+      "generationLog": [
+        {
+          "timestamp": "2026-02-10T07:28:22.164Z",
+          "action": "created",
+          "message": "Auto-detected from blueprint (priority: medium)"
+        }
+      ]
+    },
+    {
+      "id": "57ed97dc-2bcf-4f3a-b6f5-0693a282e328",
+      "name": "api-docs",
+      "type": "config",
+      "status": "pending",
+      "path": "server/src/modules/api-docs",
+      "files": [],
+      "dependencies": [],
+      "dependents": [],
+      "metadata": {
+        "description": "Configuration for API documentation.",
+        "version": "1.0.0",
+        "tags": [
+          "API documentation setup"
+        ]
+      },
+      "packages": {
+        "dependencies": [
+          "swagger-ui-express",
+          "swagger-jsdoc"
+        ],
+        "devDependencies": []
+      },
+      "config": {
+        "env": [],
+        "scripts": {}
+      },
+      "createdAt": "2026-02-10T07:28:22.164Z",
+      "updatedAt": "2026-02-10T07:28:22.164Z",
+      "generationLog": [
+        {
+          "timestamp": "2026-02-10T07:28:22.164Z",
+          "action": "created",
+          "message": "Auto-detected from blueprint (priority: low)"
+        }
+      ]
+    }
+  ],
+  "generatedAt": "2026-02-10T07:28:14.506Z",
+  "lastModifiedAt": "2026-02-10T07:28:14.507Z",
+  "dependencyGraph": {
+    "9bc6c62a-06df-4693-96d7-55fe5e19c748": [],
+    "92f9bf7f-b53f-4a21-82da-91fdde2367cb": [
+      "auth"
+    ],
+    "ec1eb28e-1046-4e2c-9aeb-d91fc367e653": [],
+    "8ceff660-9b8d-4345-82e6-59de25242938": [
+      "user"
+    ],
+    "d9869c0a-d0ef-4733-8790-46a91f4d94be": [],
+    "67f2f915-aa12-4430-9b6c-9ce7716e8b2c": [],
+    "57ed97dc-2bcf-4f3a-b6f5-0693a282e328": []
+  },
+  "codeStyle": {
+    "naming": {
+      "files": "kebab-case",
+      "classes": "PascalCase",
+      "functions": "camelCase",
+      "constants": "UPPER_SNAKE_CASE"
+    },
+    "imports": {
+      "order": [
+        "builtin",
+        "external",
+        "internal",
+        "parent",
+        "sibling",
+        "index"
+      ],
+      "pathAliases": {
+        "@app/*": "src/*",
+        "@shared/*": "src/shared/*",
+        "@modules/*": "src/modules/*"
+      }
+    },
+    "formatting": {
+      "indentSize": 2,
+      "useTabs": false,
+      "singleQuote": true,
+      "trailingComma": "all",
+      "semicolons": true
+    }
+  },
+  "hooks": {
+    "preGenerate": [],
+    "postGenerate": [],
+    "onError": []
+  },
+  "statistics": {
+    "totalModules": 7,
+    "totalFiles": 0,
+    "modulesByType": {
+      "service": 2,
+      "util": 1,
+      "controller": 1,
+      "entity": 1,
+      "dto": 1,
+      "config": 1
+    },
+    "modulesByStatus": {
+      "pending": 7
+    }
+  },
+  "protectedBranches": [
+    "main",
+    "develop"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "v1",
+  "policies": [
+    {
+      "id": "common-policy-1",
+      "type": "required",
+      "target": "config",
+      "value": "PostgreSQL is the mandatory database."
+    },
+    {
+      "id": "common-policy-2",
+      "type": "required",
+      "target": "code-pattern",
+      "value": "All business logic must reside in Services."
+    },
+    {
+      "id": "common-policy-3",
+      "type": "required",
+      "target": "feature",
+      "value": "Token-based authentication (JWT) with expiration is mandatory."
+    },
+    {
+      "id": "client-policy-1",
+      "type": "required",
+      "target": "feature",
+      "value": "All APIs must follow RESTful conventions with resource-oriented URLs."
+    },
+    {
+      "id": "client-policy-2",
+      "type": "required",
+      "target": "feature",
+      "value": "Never store tokens in localStorage; use secure HttpOnly cookies instead."
+    },
+    {
+      "id": "company-policy-1",
+      "type": "forbidden",
+      "target": "code-pattern",
+      "value": "No business logic must exist in controllers."
+    },
+    {
+      "id": "company-policy-2",
+      "type": "forbidden",
+      "target": "code-pattern",
+      "value": "No hardcoded secrets."
+    },
+    {
+      "id": "stack-guideline-warning",
+      "type": "warning",
+      "target": "code-pattern",
+      "value": "No explicit policies found in stack guidelines."
+    },
+    {
+      "id": "metadata",
+      "type": "warning",
+      "target": "config",
+      "value": "{\"extractedStack\":[\"NextJS\",\"TypeScript\",\"Material UI\",\"HTML\",\"CSS\",\"REST\",\"HTTPS\",\"Token-based authentication\",\"JWT\",\"Access Token\",\"Refresh Token\",\"PostgreSQL\",\"TypeORM\"],\"selectedStackGuidelineFiles\":[\"Stack Policy Guideline/nextjs guideline.docx\",\"Stack Policy Guideline/typescript guideline.docx\",\"Stack Policy Guideline/material UI (MUI) guidelines.docx\",\"Stack Policy Guideline/html guideline.docx\",\"Stack Policy Guideline/css guideline.docx\",\"Stack Policy Guideline/postgresql guideline.docx\",\"Stack Policy Guideline/typeorm guideline.docx\"],\"priorityOrder\":[\"Common Policy\",\"Client Policy\",\"Company Policy\",\"Stack Policy Guideline\"],\"sourceFiles\":{\"common\":[\"Common Policy/common-policy-guideline.md\"],\"client\":[\"Client Policy/client policy document.docx\"],\"company\":[\"Company Policy/company policy guidelines.docx\"],\"stack\":[\"Stack Policy Guideline/nextjs guideline.docx\",\"Stack Policy Guideline/typescript guideline.docx\",\"Stack Policy Guideline/material UI (MUI) guidelines.docx\",\"Stack Policy Guideline/html guideline.docx\",\"Stack Policy Guideline/css guideline.docx\",\"Stack Policy Guideline/postgresql guideline.docx\",\"Stack Policy Guideline/typeorm guideline.docx\"]}}"
+    }
+  ]
+}
